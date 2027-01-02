@@ -28,6 +28,8 @@ cargo test
 
 Release profile: `opt-level = "z"`, LTO, one codegen unit, `panic = "abort"`, stripped. Budgets: Binary `< 5 MB` | Peak RAM `< 22 MB`.
 
+**Linux:** the same source builds on Ubuntu — CI runs check, test and a release build on `ubuntu-latest`, and the release carries a `pubz-linux-x64.tar.gz`.
+
 ## Docs
 
 | File | Contents |
