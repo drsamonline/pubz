@@ -4,7 +4,7 @@
 **Language:** Rust 2021  
 **Mode:** **Native Desktop GUI** (`eframe`/`egui`)  
 **Targets:** Windows 10/11 & Linux  
-**Provenance:** Upgraded from [`IDEAS/PUBZ.md`](file:///G:/Users/Admin/Desktop/APPS/IDEAS/PUBZ.md).  
+**Provenance:** Upgraded from `IDEAS/PUBZ.md`.  
 **Budgets:** Binary `< 5 MB` | Peak RAM `< 22 MB`
 
 ---

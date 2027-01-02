@@ -15,7 +15,7 @@ Audit run on 2027-01-02 against the repository at that date.
 
 ## Fixes
 
-- Drop the local `file:///G:/...` provenance links in the docs (1 of them). They point at a folder that only exists on the build machine.
+- Done on 2027-01-02: the 1 local `file:///G:/...` provenance links were removed from the docs.
 - 7 `.unwrap()` calls in the source, 7 of them in `src/core/epub.rs`. Replace with handled errors so a bad file or a missing API cannot panic the app.
 - No CHANGELOG.md yet.
 
