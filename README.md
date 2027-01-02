@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="pubz: Native GUI HTML-to-EPUB3 compiler and chapter builder" width="100%">
+  <img src="assets/readme/card.svg" alt="pubz: HTML to EPUB3 compiler and chapter builder with a native GUI" width="100%">
 </p>
 <!-- visual:end -->
 
